@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Tess! 🎉</title>
+    <meta name="description" content="A special birthday wish for a special person. Happy Birthday Tess!">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Fredoka:wght@300;400;600&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Intro Overlay -->
+    <div id="intro-overlay">
+        <div class="intro-content">
+            <h1 class="font-heading">Hi Tess</h1>
+            <p>A little something to celebrate you.</p>
+            <button id="enter-btn" class="cta-btn">Enter Party <i class="fas fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <!-- Background Elements -->
+    <canvas id="confetti-canvas"></canvas>
+    <div class="glow-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">12th, <span class="highlight">January</span></div>
+        <div class="nav-links">
+            <a href="#hero">Start</a>
+            <a href="#wishes">Wishes</a>
+            <a href="#memories">Memories</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-content">
+            <div class="badge">It's Your Day!</div>
+            <h1 class="title-anim">Happy Birthday <br> <span class="gradient-text">Tess</span></h1>
+            <p class="subtitle" id="typewriter-text"
+                data-text="Wishing you a day filled with love, laughter, and infinite joy."></p>
+            <div class="hero-buttons">
+                <button id="celebrate-btn" class="cta-btn">Let's Celebrate <i class="fas fa-party-horn"></i></button>
+                <button id="gift-btn" class="secondary-btn"
+                    style="margin-left: 10px; border-color: var(--primary); color: var(--text-primary);">
+                    <i class="fas fa-gift"></i> Open Gift
+                </button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="assets/hero_main.png" alt="Birthday Duck" class="hero-img">
+        </div>
+    </header>
+
+    <!-- Gift Overlay -->
+    <div id="gift-overlay" class="gift-overlay">
+        <div class="gift-container">
+            <div class="gift-box" id="gift-box">
+                <div class="lid">
+                    <div class="bow"></div>
+                </div>
+                <div class="box-body">
+                    <div class="ribbon-vertical"></div>
+                </div>
+            </div>
+            <div class="gift-content" id="gift-content">
+                <h2>🎁 Surprise!</h2>
+                <p>You are the most amazing person I know. Here's to another year of being awesome!</p>
+                <img src="assets/meme.png" alt="Funny Birthday Meme"
+                    style="max-width: 100%; border-radius: 10px; margin-top: 1rem;">
+                <button class="close-gift">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishes Section -->
+    <section id="wishes" class="section-container">
+        <h2 class="section-title">Wishes For You</h2>
+        <div class="cards-grid">
+            <div class="wish-card glass-card">
+                <i class="fas fa-star card-icon"></i>
+                <h3>Shine Bright</h3>
+                <p>"May your year be as bright and beautiful as your smile. Keep shining, Tess!"</p>
+            </div>
+            <div class="wish-card glass-card">
+                <i class="fas fa-heart card-icon"></i>
+                <h3>Love & Joy</h3>
+                <p>"Wishing you a day filled with the same joy you bring to everyone around you."</p>
+            </div>
+            <div class="wish-card glass-card">
+                <i class="fas fa-rocket card-icon"></i>
+                <h3>New Adventures</h3>
+                <p>"Cheers to another trip around the sun! May this year bring new exciting adventures."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Candle Section -->
+    <section class="candle-section">
+        <div class="candle-container">
+            <p class="instruction">Make a wish below!</p>
+            <div class="cake">
+                <div class="plate"></div>
+                <div class="layer layer-bottom"></div>
+                <div class="layer layer-middle"></div>
+                <div class="layer layer-top"></div>
+                <div class="icing"></div>
+                <div class="candle">
+                    <div class="flame" id="flame"></div>
+                </div>
+            </div>
+            <button id="blow-candle-btn" class="secondary-btn">Make a Wish</button>
+        </div>
+    </section>
+
+    <!-- Memories Gallery (Placeholder for now) -->
+    <section id="memories" class="section-container">
+        <h2 class="section-title">Captured Moments</h2>
+        <div class="gallery-grid">
+            <img src="assets/tess1.jpg" class="gallery-item item-1" alt="Tess Memory">
+            <img src="assets/tess2.jpg" class="gallery-item item-2" alt="Tess Memory">
+            <img src="assets/tess3.jpg" class="gallery-item item-3" alt="Tess Memory">
+            <img src="assets/tess4.jpg" class="gallery-item item-4" alt="Tess Memory">
+            <img src="assets/tess5.jpg" class="gallery-item item-5" alt="Tess Memory">
+            <img src="assets/meme.png" class="gallery-item item-6" alt="Tess Meme">
+            <img src="assets/balloons.png" class="gallery-item item-7" alt="Balloons">
+        </div>
+    </section>
+
+    <footer>
+        <p>Crafted with ❤️ explicitly for Tess.</p>
+    </footer>
+
+    <!-- Music Player Widget -->
+    <div class="music-wrapper">
+        <div id="spotify-player" class="player-hidden">
+            <iframe style="border-radius:12px"
+                src="https://open.spotify.com/embed/playlist/2fd6Ejh66g704dBrNKFVfR?utm_source=generator" width="100%"
+                height="352" frameBorder="0" allowfullscreen=""
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                loading="lazy"></iframe>
+        </div>
+        <button id="music-toggle" class="glass-btn" title="Play Music">
+            <i class="fas fa-music"></i>
+        </button>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <!-- Floating Background Shapes -->
+    <ul class="circles">
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
